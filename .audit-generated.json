@@ -1,7 +1,7 @@
 {
-  "README.md": "d7232f7d13e2c29f36e20a7d2b676ea9ee33381256107f8af3452397af6dac73",
+  "README.md": "e20ce8885e1c4cb835eacb8ed5b97b24d2f5f46ca6d15a87e1b9f0ef7b80af9c",
   "collector_targets.json": "fca2695c90a9dd2a40d48b4ea813dba8c6d3e056f98fbb1e1dc89eb574f8b0d1",
-  "coverage.json": "a83e038b61fc68b930c25f5635310d938e8493c636005ed4ab7be6db6df28c56",
+  "coverage.json": "ca91b01177bf0c6f7bf6ecdf89bf89ad6758bfd8d47ae7289dfd2c6d2c649213",
   "goss.yml": "1f3c27f944880e74c9a063cfe24ad8f7c4505547656726be5a950354d96707bf",
   "section_1/section_1.1.x/cis_1.1.1.yml": "6ff71c68a9b3e13f6747e2df0369f5fa642a8b2acfd3c6cb7d3ca325b8f1aef1",
   "section_1/section_1.1.x/cis_1.1.2.yml": "e457619ad9e61c0867bf77b45ed8666ab81f882b22b63c132e6a72a76c52351a",
@@ -274,7 +274,7 @@
   "section_18/section_18.9/cis_18.9.36.2.yml": "034588e276442e857c53ce511761a0375d774544cef4423b7a536e97145504d7",
   "section_18/section_18.9/cis_18.9.39.1.yml": "04e4dfb2771c26acfe96265508200117d84eaa00848b926aa5587be6d6d54f81",
   "section_18/section_18.9/cis_18.9.4.1.yml": "91d7e1457659b1b81977ea1835ae8530ca555d0de26a5c463d2188edf899429b",
-  "section_18/section_18.9/cis_18.9.4.2.yml": "ec8cd24d069289e501499b03c354c8b6e62aa964e404efcf82a284176cf41c86",
+  "section_18/section_18.9/cis_18.9.4.2.yml": "6143879cf96826cc4072ffc6096551102ec014954295ca549ad0115be5e91809",
   "section_18/section_18.9/cis_18.9.47.11.1.yml": "466cf247299a8d194aa4e5ded34aa8445897a75659e171fce59b138de19b6f5a",
   "section_18/section_18.9/cis_18.9.47.5.1.yml": "57dd1b3243c19d85ba290388948df0a1cd46453892a5912c6d2ce2a5a4c4ba10",
   "section_18/section_18.9/cis_18.9.49.1.yml": "1ac6dd5b9380b3fb45b5ae2a37c796ceea264b8fd1d0e2e97d8212deb16bad62",
@@ -310,7 +310,7 @@
   "section_2/section_2.2/cis_2.2.16.yml": "0a519e534334f099beeabc2bcf8d9dc9d6cea0dbe07bcd3ad8c54eded645026b",
   "section_2/section_2.2/cis_2.2.17.yml": "efbf8f7263284952a6633d56881fc3a4969d7fbd4e7ef053d707e0e5efe60f39",
   "section_2/section_2.2/cis_2.2.18.yml": "60c4e18a27cc8d3c5241636b415aee36dd2d13bddfe2cc2e44018ff1f6200b14",
-  "section_2/section_2.2/cis_2.2.19.yml": "6813cc8db0299fea5dc434f9050d190e303c2c8bc521f056d82e3bf1a629ee46",
+  "section_2/section_2.2/cis_2.2.19.yml": "76e43f3586a383bd89bb00a57f8036433521ea933a1225d245a09ba22afc1355",
   "section_2/section_2.2/cis_2.2.2.yml": "cb5e674a0214e16449e49e6fb92a276d7cac7218e20f791de91b30de82d34533",
   "section_2/section_2.2/cis_2.2.20.yml": "03d2af30607ba2db0391d0cb5d9e736a8842f1f1e72a4bfafe1b5f5ffed4a7ce",
   "section_2/section_2.2/cis_2.2.21.yml": "b855c01cb370d3e3bc46807e62b72ccdedd3ddad37a21d400eb6d6baa4d01293",
@@ -326,11 +326,11 @@
   "section_2/section_2.2/cis_2.2.30.yml": "b4fdd0b0e96d585b38399c918e7f9bf2531ea33e6d4dc9c2adb93fe2ee9cd1e0",
   "section_2/section_2.2/cis_2.2.31.yml": "38f0db799e13e291afd9facf427c61b6e3846e6ceaf9f6675218985017e0cf2e",
   "section_2/section_2.2/cis_2.2.32.yml": "3f44958c4972911bfcc71376650a40fffbce984f0dd5b4177089ac8a5b45bac7",
-  "section_2/section_2.2/cis_2.2.33.yml": "daa79d2d2d042e3870837defe21fd3965c92c6d5d8a7f2b616d1e40675d42436",
+  "section_2/section_2.2/cis_2.2.33.yml": "8da4b7b827a957b6c45232c5d35e7aae68ec8cc36a2f181dd6b7f64832c0bc19",
   "section_2/section_2.2/cis_2.2.35.yml": "cb5a812f5b5a21c262787ea7c3368c6a752b846db7d025b95b0d2db12b5600a1",
   "section_2/section_2.2/cis_2.2.36.yml": "5fa56a97c6726b5a23bfcf4ffd3964a7235c40117a8f737f64ed83a99b3c8d74",
   "section_2/section_2.2/cis_2.2.37.yml": "d1c69fe3e5a7c7665f53afb5662c2abe2f953d5aa28b170248cb19918fd63fa1",
-  "section_2/section_2.2/cis_2.2.38.yml": "b0dd6ac9ab003a83dd29137525c8a92794f4b99fa53d4c0047497320a9883ff9",
+  "section_2/section_2.2/cis_2.2.38.yml": "25a7939f157d1562e7e174f51df06d0d8cf4129cf8fdeebcfcbda88e77af2912",
   "section_2/section_2.2/cis_2.2.39.yml": "6d1bd234fed418df76b93fd728e974e4cae78510917f06032ff388314f95a89a",
   "section_2/section_2.2/cis_2.2.4.yml": "8c31d41b2118ede6c5175df16d2f657fa141d8598530fc0755121ac5044846a6",
   "section_2/section_2.2/cis_2.2.40.yml": "08c5dace5ed72b468d49461073a2bdaed4f9baff34a16c83d70a533cdc194aef",
@@ -444,5 +444,5 @@
   "section_9/section_9.x/cis_9.3.7.yml": "7c3bf0ecee5055da0160e1dd8caa9ce08f8dac4d03b7426c636cbbbfbca3d645",
   "section_9/section_9.x/cis_9.3.8.yml": "dbd1f074d3d60b5a232e775ecbf5fa98fe37ba65c19edd35195a6b94a5f92dd0",
   "section_9/section_9.x/cis_9.3.9.yml": "a3baaf1822f2fc42c4d14c5bd47824d25f0f4f4c132f843a762b473b685a7e98",
-  "vars/CIS.yml": "0ebcaf2dea380289c2dd66fd3cffc68535637148cb4b5d58ff2308ee1a29d5cd"
+  "vars/CIS.yml": "ea6c33dc211368fd7e6bcca3d0a17977bd86d5c2f302308bfe95c35415e8ce6c"
 }

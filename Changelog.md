@@ -1,6 +1,14 @@
 # Changes to Windows-2022-CIS-Audit
 
 ## CIS Benchmark v4.0.0
+## December 2026 - QA fixes
+
+- 2.2.19, 2.2.33 and 2.2.38 assert the exact members for the host's Hyper-V, IIS and Exchange state
+- 18.9.4.2 title line-wrap removed
+- run_audit.ps1 auditpol backup uses a per-run file and is read only on success
+- .gitignore secrets and keys block added
+
+## CIS Benchmark v4.0.0
 ## October 2026 - QA fixes
 
 - 2.3.5.2 asserts VulnerableChannelAllowList is absent

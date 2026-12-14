@@ -9,7 +9,7 @@ file:
     path: '{{ .Vars.win22cis_snapshot_dir }}\PrivilegeRights.SeImpersonatePrivilege'
     exists: true
     contents:
-      - '/^S-1-5-19,S-1-5-20,S-1-5-32-544(,S-1-5-32-568)?,S-1-5-6$/'
+      - '{{ if .Vars.win22cis_iis_and_web_services_installed }}/^S-1-5-19,S-1-5-20,S-1-5-32-544,S-1-5-32-568,S-1-5-6$/{{ else }}/^S-1-5-19,S-1-5-20,S-1-5-32-544,S-1-5-6$/{{ end }}'
     meta:
       memberserver: 1
       server: 1

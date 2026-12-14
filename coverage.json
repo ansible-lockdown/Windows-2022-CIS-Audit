@@ -386,7 +386,7 @@
     "resources": [
       "file"
     ],
-    "hand_finish": true,
+    "hand_finish": false,
     "reason": null
   },
   {
@@ -568,7 +568,7 @@
     "resources": [
       "file"
     ],
-    "hand_finish": true,
+    "hand_finish": false,
     "reason": null
   },
   {
@@ -626,7 +626,7 @@
     "resources": [
       "file"
     ],
-    "hand_finish": true,
+    "hand_finish": false,
     "reason": null
   },
   {
@@ -3236,7 +3236,7 @@
   },
   {
     "rule_id": "18.9.4.2",
-    "title": "Ensure 'Remote host allows delegation of non- exportable credentials' is set to 'Enabled'",
+    "title": "Ensure 'Remote host allows delegation of non-exportable credentials' is set to 'Enabled'",
     "emitted": true,
     "gate": "win22cis_level_1",
     "file": "section_18/section_18.9/cis_18.9.4.2.yml",

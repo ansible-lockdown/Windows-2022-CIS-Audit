@@ -50,6 +50,18 @@ benchparse/
 # audit output and the policy snapshot the collector writes
 audit_*.json
 audit_*.txt
-win11cis_policy_snapshot.txt
+win22cis_policy_snapshot.txt
 # candidate regenerations of hand-edited spec files
 .regen/
+
+# Secrets / keys
+*.vault
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.credentials
+*vault_pass*
+.vault_pass

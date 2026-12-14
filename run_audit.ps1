@@ -245,16 +245,20 @@ function New-PolicySnapshot {
     # header, and the collector works on any display language. auditpol writes
     # the GUID upper-case and the role lower-case, so the key is normalised.
     $auditByGuid = @{}
-    $backup = Join-Path $env:TEMP 'lockdown_audit_auditpol.csv'
+    # A fresh name per run, removed first and trusted only on a zero exit, so a
+    # file left by an interrupted run is never read as the current policy; on
+    # failure every target is recorded ABSENT and fails loudly.
+    $backup = Join-Path $env:TEMP "lockdown_audit_auditpol_$PID.csv"
+    Remove-Item -LiteralPath $backup -Force -ErrorAction SilentlyContinue
     & auditpol /backup /file:"$backup" | Out-Null
-    if (Test-Path -LiteralPath $backup) {
+    if ($LASTEXITCODE -eq 0 -and (Test-Path -LiteralPath $backup)) {
         foreach ($row in Get-Content -LiteralPath $backup) {
             if ($row -match '(\{[0-9A-Fa-f-]{36}\}).*,(\d+)\s*$') {
                 $auditByGuid[(Normalize-AuditGuid $Matches[1])] = [int]$Matches[2]
             }
         }
-        Remove-Item -LiteralPath $backup -Force -ErrorAction SilentlyContinue
     }
+    Remove-Item -LiteralPath $backup -Force -ErrorAction SilentlyContinue
     foreach ($target in $targets.auditpol) {
         $guidKey = Normalize-AuditGuid $target.guid
         if ($guidKey -and $auditByGuid.ContainsKey($guidKey)) {
