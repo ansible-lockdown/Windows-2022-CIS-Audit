@@ -11,8 +11,8 @@ file:
     contents:
       - '/^S-1-5-113,S-1-5-32-546$/'
     skip: {{ if not .Vars.win22cis_win_skip_for_test }}false{{ else }}true{{ end }}
+    skip-reason: "win_skip_for_test is set - the role leaves this control alone so the managing connection survives; set win_skip_for_test: false to apply it"
     meta:
-      skip_reason: "win_skip_for_test is set - the role leaves this control alone so the managing connection survives; set win_skip_for_test: false to apply it"
       memberserver: 1
       server: 1
       CIS_ID:

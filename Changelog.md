@@ -7,6 +7,9 @@
 - 18.9.4.2 title line-wrap removed
 - run_audit.ps1 auditpol backup uses a per-run file and is read only on success
 - .gitignore secrets and keys block added
+- goss.yml renamed to syver.yml
+- skip-reason on every deliberate skip
+- run_audit.ps1 requires syver 0.23.0
 
 ## CIS Benchmark v4.0.0
 ## October 2026 - QA fixes
