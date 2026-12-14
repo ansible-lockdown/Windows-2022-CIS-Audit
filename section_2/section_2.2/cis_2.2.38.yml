@@ -9,7 +9,7 @@ file:
     path: '{{ .Vars.win22cis_snapshot_dir }}\PrivilegeRights.SeSecurityPrivilege'
     exists: true
     contents:
-      - '/^(NAME:Exchange Servers,)?S-1-5-32-544$/'
+      - '{{ if .Vars.win22cis_exchange_server_running }}/^NAME:Exchange Servers,S-1-5-32-544$/{{ else }}/^S-1-5-32-544$/{{ end }}'
     meta:
       domaincontroller: 1
       server: 1
