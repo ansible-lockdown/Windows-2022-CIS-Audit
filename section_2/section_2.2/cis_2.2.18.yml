@@ -9,7 +9,7 @@ file:
     path: '{{ .Vars.win22cis_snapshot_dir }}\PrivilegeRights.SeCreateSymbolicLinkPrivilege'
     exists: true
     contents:
-      - '/^S-1-5-32-544(,S-1-5-83-0)?$/'
+      - '{{ if .Vars.win22cis_hyperv_installed }}/^S-1-5-32-544,S-1-5-83-0$/{{ else }}/^S-1-5-32-544$/{{ end }}'
     meta:
       memberserver: 1
       server: 1

@@ -33,6 +33,8 @@ win22cis_system_role: 'memberserver'
 win22cis_win_skip_for_test: false
 win22cis_iis_and_web_services_installed: false
 win22cis_adfs_installed: false
+win22cis_hyperv_installed: false
+win22cis_exchange_server_running: false
 
 
 ##

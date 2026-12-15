@@ -1,6 +1,17 @@
 # Changes to Windows-2022-CIS-Audit
 
 ## CIS Benchmark v5.1.1
+## December 2026 - QA fixes
+
+- 2.2.18, 2.2.32 and 2.2.37 assert the exact members for the host's Hyper-V, IIS and Exchange state
+- 18.9.29.3, 18.9.35.6.1 and 18.9.35.6.2 title line-wraps removed
+- run_audit.ps1 auditpol backup uses a per-run file and is read only on success
+- .gitignore secrets and keys block added
+- goss.yml renamed to syver.yml
+- skip-reason on every deliberate skip
+- run_audit.ps1 requires syver 0.23.0
+
+## CIS Benchmark v5.1.1
 ## November 2026 - benchmark v5.1.1
 
 - regenerated for v5.1.1, 405 of 408 controls asserted
